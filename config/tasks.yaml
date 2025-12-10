@@ -1,0 +1,48 @@
+# write_section_task:
+#   description: >
+#     Write a comprehensive section on the topic: "{topic}"
+
+#     Your content should:
+#     1. Begin with a brief introduction to the section topic
+#     2. Explain all key concepts clearly with examples
+#     3. Include practical applications or exercises where appropriate
+#     4. End with a summary of key points
+#     5. Be approximately 500-800 words in length
+
+#     Format your content in Markdown with appropriate headings, lists, and emphasis.
+
+
+#     Make sure your content maintains consistency with previously written sections
+#     and builds upon concepts that have already been explained.
+#   expected_output: >
+#     A well-structured, comprehensive section in Markdown format that thoroughly
+#     explains the topic and is appropriate for the target audience.
+
+# research_task:
+#   description: >
+#     Research using latest article related to "{topic}"
+
+#     Your research should:
+#     1. Identify and summarize the latest developments in the topic  
+#     2. Provide references to credible sources
+#     3. Highlight any controversies or differing viewpoints  
+#     4. Suggest potential areas for further exploration or study
+
+#   expected_output: >
+#     A well-structured research summary that includes key findings, references,
+#     and suggestions for further study.
+
+article_task :
+  description: >
+    Write a comprehensive 1000-word article about "{topic}"
+
+    Your research should strictly includes following sections:
+    1. Title and Introduction
+    2. Main Body with subheadings covering key aspects of the topic
+    3. Conclusion summarizing the main points
+    4. References to credible sources
+    
+    Collaborate with your teammates to ensure accuracy and quality.
+
+  expected_output: >
+    A well-structured article in Markdown format that thoroughly  explains the topic and is appropriate for the target audience. 
